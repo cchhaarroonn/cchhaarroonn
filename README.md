@@ -51,10 +51,3 @@ Ja sam developer fokusiran na izgradnju modernih web aplikacija, rad s bazama po
 </p>
 
 ---
-
-### 🤝 Povežimo se!
-- **LinkedIn:** [Tvoj LinkedIn profil](https://linkedin.com/in/tvoje-ime)
-- **Discord:** xpizkuzis
-- **Telegram:** charoncic
-
-⭐️ *Slobodno baci pogled na moje repozitorije i ostavi zvjezdicu ako ti se nešto svidi!*
