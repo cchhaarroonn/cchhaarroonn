@@ -23,9 +23,9 @@
 <ellipse rx="210" ry="78" transform="rotate(11)" opacity="0.69"/>
 <ellipse rx="215" ry="81" transform="rotate(15)" opacity="0.73"/>
 <circle r="108" stroke-dasharray="2 10"/><circle r="82" fill="#160c11" stroke="#883041"/>
-<path d="M0 -72 L17 -17 72 0 17 17 0 72 -17 17 -72 0 -17 -17Z" fill="url(#red)" stroke="none"/>
+<path d="M-30 -25 L-56 0 -30 25 M30 -25 L56 0 30 25 M12 -40 L-12 40" stroke="url(#red)" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="-165" cy="76" r="6" fill="#ffd166" stroke="none"/></g>
-<g font-family="monospace" font-size="23" fill="#ff7985"><text x="60" y="66" letter-spacing="4">KISHIN  /  RIJEKA, HR</text>
+<g font-family="monospace" font-size="23" fill="#ff7985"><text x="60" y="66" letter-spacing="4">RIJEKA, CROATIA</text>
 <text x="54" y="184" font-family="Arial, sans-serif" font-size="119" font-weight="900" letter-spacing="-4" fill="#f2ecec">CHARON<tspan fill="#e63749">.</tspan></text>
 <text x="61" y="242" font-size="29" fill="#e1cfd1">Java &amp; Go developer</text></g>
 </svg>
