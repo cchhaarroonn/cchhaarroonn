@@ -1,4 +1,4 @@
-![Charon — Java and Go developer in Rijeka, Croatia](./charon.svg?v=2)
+![Charon — Java and Go developer in Rijeka, Croatia](https://raw.githubusercontent.com/cchhaarroonn/cchhaarroonn/011e1c6884ba8907cb2be6a7be975d466781eff9/charon.svg)
 
 ### Hey, I'm Charon 👋
 
