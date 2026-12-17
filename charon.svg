@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="292" viewBox="0 0 1200 292">
+<title>Charon — Java and Go developer in Rijeka, Croatia</title>
+<defs>
+<radialGradient id="sky" cx="80%" cy="50%" r="58%"><stop stop-color="#61131f"/><stop offset=".54" stop-color="#260e15"/><stop offset="1" stop-color="#0b0809"/></radialGradient>
+<linearGradient id="red" x2="0" y2="1"><stop stop-color="#ff747c"/><stop offset="1" stop-color="#d62839"/></linearGradient>
+<pattern id="mesh" width="34" height="34" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1.1" fill="#ffb5b5" opacity=".21"/></pattern>
+</defs>
+<rect width="1200" height="292" rx="20" fill="url(#sky)"/>
+<rect x="540" width="650" height="292" fill="url(#mesh)"/>
+<g transform="translate(948 146)" fill="none" stroke="#ff6979">
+<ellipse rx="150" ry="42" transform="rotate(-37)" opacity="0.27"/>
+<ellipse rx="155" ry="45" transform="rotate(-33)" opacity="0.31"/>
+<ellipse rx="160" ry="48" transform="rotate(-29)" opacity="0.34"/>
+<ellipse rx="165" ry="51" transform="rotate(-25)" opacity="0.38"/>
+<ellipse rx="170" ry="54" transform="rotate(-21)" opacity="0.41"/>
+<ellipse rx="175" ry="57" transform="rotate(-17)" opacity="0.45"/>
+<ellipse rx="180" ry="60" transform="rotate(-13)" opacity="0.48"/>
+<ellipse rx="185" ry="63" transform="rotate(-9)" opacity="0.52"/>
+<ellipse rx="190" ry="66" transform="rotate(-5)" opacity="0.55"/>
+<ellipse rx="195" ry="69" transform="rotate(-1)" opacity="0.59"/>
+<ellipse rx="200" ry="72" transform="rotate(3)" opacity="0.62"/>
+<ellipse rx="205" ry="75" transform="rotate(7)" opacity="0.66"/>
+<ellipse rx="210" ry="78" transform="rotate(11)" opacity="0.69"/>
+<ellipse rx="215" ry="81" transform="rotate(15)" opacity="0.73"/>
+<circle r="108" stroke-dasharray="2 10"/><circle r="82" fill="#160c11" stroke="#883041"/>
+<path d="M0 -72 L17 -17 72 0 17 17 0 72 -17 17 -72 0 -17 -17Z" fill="url(#red)" stroke="none"/>
+<circle cx="-165" cy="76" r="6" fill="#ffd166" stroke="none"/></g>
+<g font-family="monospace" font-size="23" fill="#ff7985"><text x="60" y="66" letter-spacing="4">KISHIN  /  RIJEKA, HR</text>
+<text x="54" y="184" font-family="Arial, sans-serif" font-size="119" font-weight="900" letter-spacing="-4" fill="#f2ecec">CHARON<tspan fill="#e63749">.</tspan></text>
+<text x="61" y="242" font-size="29" fill="#e1cfd1">Java &amp; Go developer</text></g>
+</svg>
